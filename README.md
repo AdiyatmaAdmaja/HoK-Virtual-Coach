@@ -1,7 +1,7 @@
 # HOK Virtual Coach: Hybrid Draft Pick Recommendation Model for Honor of Kings (ARM + LSTM + MLP)
 
 [![Dataset DOI](https://img.shields.io/badge/Mendeley%20Data%20DOI-10.17632%2F9rsnbfn97y.1-blue)](https://doi.org/10.17632/9rsnbfn97y.1)
-[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF)]([INSERT_KAGGLE_DATASET_LINK_HERE])
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF)](https://www.kaggle.com/datasets/adiyatmaadmaja/honor-of-kings-professional-dataset-20252026)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
