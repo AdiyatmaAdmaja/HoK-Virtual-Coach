@@ -25,7 +25,7 @@ In professional **Honor of Kings (HOK)** tournaments, the pre-match draft pick p
 The primary dataset (**Indonesia Kings Laga / IKL Honor of Kings Professional Draft Pick Dataset, 2025–2026**) comprises **569 raw professional matches** (**10,242 draft actions**) across `Spring_2025`, `Fall_2025`, and `Spring_2026` along with a static reference table of **113 unique heroes** (`hero_list.csv`), validated via three-stage triangulation against Liquipedia and official YouTube VOD broadcasts. Filtering 10 matches containing tournament-rule missing values (*No Ban Penalties* and *Game 7 Ultimate Battle Blind Pick*) plus 1 anomaly match (`Match_20250413_23`) yields the **558 clean standard-draft matches (10,044 draft actions)** used for modeling.
 
 * **Canonical Archive (Mendeley Data DOI):** [https://doi.org/10.17632/9rsnbfn97y.1](https://doi.org/10.17632/9rsnbfn97y.1)
-* **Community Mirror (Kaggle Datasets):** [https://www.kaggle.com/datasets/adiyatmaadmaja/honor-of-kings-professional-dataset-20252026]([https://www.kaggle.com/datasets/adiyatmaadmaja/honor-of-kings-professional-dataset-20252026])
+* **Community Mirror (Kaggle Datasets):** [https://www.kaggle.com/datasets/adiyatmaadmaja/honor-of-kings-professional-dataset-20252026](https://www.kaggle.com/datasets/adiyatmaadmaja/honor-of-kings-professional-dataset-20252026)
 
 > **Note:** In `Data/`, `ikl_draft_all_seasons_raw.csv` is the exact consolidation of `ikl_draft_Spring_2025.csv`, `ikl_draft_Fall_2025.csv`, and `ikl_draft_Spring_2026.csv`. Do not concatenate them together, as doing so will duplicate the matches.
 
