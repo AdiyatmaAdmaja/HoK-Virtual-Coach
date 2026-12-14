@@ -1,4 +1,4 @@
-NO,Tanggal_Match,Match_ID,Match_Sequence,Tournament_Season,Team_Name,Team_Side,Draft_Order,Is_Ban,Hero_ID,Hero_Name,Hero_Tipe,Hero_Role,Match_Outcome
+NO,Match_Date,Match_ID,Match_Sequence,Tournament_Season,Team_Name,Team_Side,Draft_Order,Is_Ban,Hero_ID,Hero_Name,Hero_Tipe,Hero_Role,Match_Outcome
 1,8/22/2025,Match_20250822_1,1,Fall_2025,AE,Blue,1,TRUE,176,Yuhuan,Mage,Mid_Lane,Red_Win
 2,8/22/2025,Match_20250822_1,1,Fall_2025,VESA,Red,2,TRUE,146,Luna,Fighter,Jungler,Red_Win
 3,8/22/2025,Match_20250822_1,1,Fall_2025,AE,Blue,3,TRUE,134,Dharma,Fighter,Clash_Lane,Red_Win
